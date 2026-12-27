@@ -1,0 +1,262 @@
+{
+  "intro": "Platforms I've helped build across regulated, high-traffic, and enterprise domains.",
+  "moreUrl": "https://github.com/ThanhDeveloper",
+  "projects": [
+    {
+      "id": "accord",
+      "name": "Accord",
+      "companyId": "fpt-software",
+      "domain": "RegTech / Compliance",
+      "featured": true,
+      "role": "Team Lead",
+      "teamSize": "30+",
+      "summary": "Regulatory technology platform for SM&CR (Senior Managers & Certification Regime) in UK financial services, with GDPR data retention, right to erasure, consent management, and audit trails.",
+      "tech": [
+        "ASP.NET Core",
+        "React",
+        "SQL Server",
+        "Service Broker",
+        "AWS Cognito",
+        "Azure DevOps",
+        "Syncfusion",
+        "Scriban"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "sofia",
+      "name": "Sofia",
+      "companyId": "axon-active",
+      "domain": "Healthcare",
+      "featured": true,
+      "role": "Senior Software Engineer",
+      "teamSize": "50+",
+      "summary": "Enterprise healthcare platform for doctors and patients in Switzerland, Germany, and Italy, covering online scheduling, consultation, and prescription on an event-driven microservices architecture.",
+      "tech": [
+        "ASP.NET Core",
+        "GraphQL",
+        "Hot Chocolate",
+        "React",
+        "Relay",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Argo CD",
+        "Azure DevOps"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "flytern",
+      "name": "Flytern",
+      "companyId": "one-global",
+      "domain": "Travel & Hospitality",
+      "featured": true,
+      "role": "Freelance, backend-focused",
+      "teamSize": null,
+      "summary": "Online flight and hotel booking platform for the Middle East, with real-time pricing, booking, and payment workflows on microservices.",
+      "tech": [
+        "ASP.NET Core",
+        "React",
+        "SQL Server",
+        "Docker",
+        "Ocelot",
+        "Firebase",
+        "Twilio"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "oubkh",
+      "name": "OUBKH",
+      "companyId": "cmc-global",
+      "domain": "Finance",
+      "featured": true,
+      "role": "Backend Developer",
+      "teamSize": "12",
+      "summary": "Financial management system for a Singapore client, supporting stock-related operations, ticker symbol management, user activity tracking, and background processing.",
+      "tech": [
+        "ASP.NET Core",
+        "React",
+        "Redis",
+        "SQL Server",
+        "Worker Service",
+        "IIS",
+        "AWS"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "one-maritime",
+      "name": "One Maritime Portal",
+      "companyId": "cmc-global",
+      "domain": "Maritime",
+      "featured": false,
+      "role": "Backend Developer",
+      "teamSize": "40",
+      "summary": "Government-facing portal supporting scheduling, document processing, and operations for SMEs in Singapore's shipping industry.",
+      "tech": [
+        "ASP.NET Core",
+        "Azure",
+        "MongoDB",
+        "SQL Server",
+        "SqlKata",
+        "OpenVPN"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "og-cms",
+      "name": "OG CMS",
+      "companyId": "one-global",
+      "domain": "CMS",
+      "featured": false,
+      "role": null,
+      "teamSize": null,
+      "summary": "Migrated a legacy CMS from .NET Framework to .NET Core, improving performance and adding container support and modern deployment pipelines.",
+      "tech": [
+        ".NET",
+        "SQL Server",
+        "Docker"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "og-league",
+      "name": "OG League",
+      "companyId": "one-global",
+      "domain": "Marketing & CMS",
+      "featured": false,
+      "role": null,
+      "teamSize": null,
+      "summary": "Marketing and content management platform for One Global Holding. Built scalable, multi-tenant backend services with real-time analytics and campaign management.",
+      "tech": [
+        ".NET",
+        "SQL Server",
+        "Docker",
+        "Redis"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "biduty",
+      "name": "Biduty",
+      "companyId": "glotech",
+      "domain": "E-commerce & Auctions",
+      "featured": false,
+      "role": "Team Lead",
+      "teamSize": "8",
+      "summary": "E-commerce and online auction platform integrating MoMo payments, Goship real-time shipping, and social login.",
+      "tech": [
+        "ASP.NET Web API",
+        "Angular 12",
+        "TypeScript",
+        "PostgreSQL",
+        "OAuth2",
+        "Docker",
+        "AWS",
+        "Nginx"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "nel",
+      "name": "Nel",
+      "companyId": "glotech",
+      "domain": "Healthcare Education",
+      "featured": false,
+      "role": "Fullstack Software Engineer",
+      "teamSize": "8",
+      "summary": "Healthcare management and simulation system used by universities in Japan for health data analysis and education.",
+      "tech": [
+        "ASP.NET Web API",
+        "Angular 12",
+        "PostgreSQL"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "ive",
+      "name": "IVE",
+      "companyId": "glotech",
+      "domain": "Insurance",
+      "featured": false,
+      "role": "Fullstack Software Engineer",
+      "teamSize": "8",
+      "summary": "Insurance receipt validation system for a Japanese client, with invoice integrity checks, error reporting, and batch master data import.",
+      "tech": [
+        "ASP.NET Core Web API",
+        "Angular 12"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "erp-manufacturing",
+      "name": "ERP & E-commerce Systems",
+      "companyId": "bys",
+      "domain": "Manufacturing & Retail",
+      "featured": false,
+      "role": "Software Engineer",
+      "teamSize": "50+",
+      "summary": "ERP and e-commerce systems for Vietnamese businesses, including Ty Lien Plastic (HR and payroll), Pho Xinh Furniture (production and inventory), and Thanh Vinh Wood (HR, warehouse, and production).",
+      "tech": [
+        "C#",
+        "WinForms",
+        "SQL Server",
+        "Git"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "ktv-working-drone",
+      "name": "KTV Working Drone",
+      "companyId": "ktv-drone",
+      "domain": "Drone Operations & HRM",
+      "featured": false,
+      "role": "Freelance",
+      "teamSize": null,
+      "summary": "Drone operation and workforce management applications for a client in Norway.",
+      "tech": [
+        "ASP.NET Core",
+        "React",
+        "SQL Server",
+        "Docker",
+        "Twilio",
+        "Cursor"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    },
+    {
+      "id": "debera",
+      "name": "Debera",
+      "companyId": "debera",
+      "domain": "Ride-hailing",
+      "featured": false,
+      "role": "Freelance",
+      "teamSize": null,
+      "summary": "Ride-hailing applications for a Japanese client: bug fixing, upgrades, and recovery of a build with missing source code.",
+      "tech": [
+        "ASP.NET Core",
+        "WPF",
+        "SQL Server",
+        "Firebase",
+        "SignalR",
+        "Cursor"
+      ],
+      "repoUrl": null,
+      "demoUrl": null
+    }
+  ]
+}

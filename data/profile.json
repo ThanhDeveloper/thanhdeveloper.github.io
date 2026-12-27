@@ -1,0 +1,99 @@
+{
+  "name": "Nguyen Tam Thanh",
+  "role": "Senior Software Engineer",
+  "location": "Da Nang, Vietnam",
+  "headline": "I build scalable backend systems with .NET and microservices.",
+  "intro": "Senior Software Engineer with 7+ years of experience in full-stack and backend development for enterprise and large-scale systems, specializing in ASP.NET Core, microservices, and cloud-native platforms on Azure and AWS.",
+  "avatar": {
+    "src": "assets/images/avatar.webp",
+    "alt": "Portrait of Nguyen Tam Thanh",
+    "width": 640,
+    "height": 800
+  },
+  "yearsOfExperience": "7+",
+  "about": [
+    "I develop and maintain enterprise-grade web applications for international clients, with strong expertise in ASP.NET Core, microservices architecture, RESTful APIs, GraphQL, and cloud-native systems on Azure and AWS.",
+    "I work effectively in Agile/Scrum teams and alongside clients and stakeholders. I care about designing scalable distributed systems, mentoring engineers, and raising engineering standards through clean architecture, DevOps automation, and cloud-native development."
+  ],
+  "email": "thanhdev98@gmail.com",
+  "contactMessage": "Reach me through any of the channels below. I'll get back to you as soon as I can.",
+  "social": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@ThanhDeveloper",
+      "url": "https://github.com/ThanhDeveloper",
+      "icon": "b-github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Connect with me",
+      "url": "https://www.linkedin.com/in/thanh-nguyen-tam-81b140184/",
+      "icon": "b-linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "thanhdev98@gmail.com",
+      "url": "mailto:thanhdev98@gmail.com",
+      "icon": "i-mail"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "handle": "Nguyen Tam Thanh",
+      "url": "https://www.facebook.com/NguyenTamThanh1998/",
+      "icon": "b-facebook"
+    }
+  ],
+  "resume": {
+    "enabled": true,
+    "label": "Download CV (Word)",
+    "file": "assets/documents/resume.docx",
+    "downloadName": "Nguyen_Tam_Thanh_Resume.docx",
+    "pdf": {
+      "label": "PDF",
+      "file": "assets/documents/resume.pdf",
+      "downloadName": "Nguyen_Tam_Thanh_Resume.pdf"
+    },
+    "previewEnabled": true,
+    "previewLabel": "View CV"
+  },
+  "industries": [
+    {
+      "name": "Healthcare & telemedicine",
+      "summary": "Large-scale platforms for online consultation, prescription, and patient management for European clients."
+    },
+    {
+      "name": "RegTech & compliance",
+      "summary": "GDPR compliance, SM&CR governance, audit trails, consent management, and workflow automation for UK financial organizations."
+    },
+    {
+      "name": "Travel & reservations",
+      "summary": "Flight and hotel booking with real-time pricing, third-party integrations, and secure payments."
+    },
+    {
+      "name": "Finance & maritime",
+      "summary": "Financial and maritime management systems, including government-facing platforms built on microservices."
+    },
+    {
+      "name": "E-commerce & marketing",
+      "summary": "CMS and campaign management with bulk messaging, user segmentation, and high-volume delivery."
+    },
+    {
+      "name": "ERP & enterprise",
+      "summary": "ERP and internal management systems for manufacturing and business operations."
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "Proficient"
+    },
+    {
+      "name": "Vietnamese",
+      "level": "Native"
+    }
+  ]
+}

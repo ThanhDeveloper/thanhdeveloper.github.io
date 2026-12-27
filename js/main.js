@@ -1,103 +1,45 @@
-/* ==================== Navigation Menu ==================== */
-const navMenu = document.getElementById('nav-menu');
-const navToggle = document.getElementById('nav-toggle');
-const navClose = document.getElementById('nav-close');
-const navLinks = document.querySelectorAll('.nav-link');
+import { h } from './lib/dom.js';
+import { loadContent } from './lib/data.js';
+import { resolveResume } from './lib/resume.js';
+import { hero } from './sections/hero.js';
+import { about } from './sections/about.js';
+import { experience } from './sections/experience.js';
+import { projects } from './sections/projects.js';
+import { skills } from './sections/skills.js';
+import { certifications } from './sections/certifications.js';
+import { achievements } from './sections/achievements.js';
+import { education } from './sections/education.js';
+import { contact } from './sections/contact.js';
+import { initTheme } from './ui/theme.js';
+import { initNavigation } from './ui/navigation.js';
+import { initReveal, initCopyButtons } from './ui/interactions.js';
 
-// Show menu
-if (navToggle) {
-    navToggle.addEventListener('click', () => {
-        navMenu.classList.add('show-menu');
-    });
+/** Page order. */
+const SECTIONS = [hero, about, experience, projects, skills, certifications, achievements, education, contact];
+
+async function init() {
+  const main = document.getElementById('main');
+  initTheme();
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+
+  try {
+    const content = await loadContent();
+    const context = { resume: await resolveResume(content.profile.resume) };
+    main.append(...SECTIONS.map((render) => render(content, context)).filter(Boolean));
+    initNavigation(content.navigation.items);
+    initReveal();
+    initCopyButtons();
+    // Sections did not exist when the browser first tried to follow the hash.
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+  } catch (error) {
+    console.error(error);
+    main.replaceChildren(h('div', { class: 'container fallback', role: 'alert' },
+      h('h1', {}, 'The portfolio could not load'),
+      h('p', {}, 'Please refresh the page, or visit ',
+        h('a', { href: 'https://github.com/ThanhDeveloper' }, 'my GitHub profile'), '.')));
+  } finally {
+    main.removeAttribute('aria-busy');
+  }
 }
 
-// Hide menu
-if (navClose) {
-    navClose.addEventListener('click', () => {
-        navMenu.classList.remove('show-menu');
-    });
-}
-
-// Close menu when clicking on nav links
-navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        navMenu.classList.remove('show-menu');
-    });
-});
-
-/* ==================== Active Link on Scroll ==================== */
-const sections = document.querySelectorAll('section[id]');
-
-function scrollActive() {
-    const scrollY = window.pageYOffset;
-
-    sections.forEach(section => {
-        const sectionHeight = section.offsetHeight;
-        const sectionTop = section.offsetTop - 100;
-        const sectionId = section.getAttribute('id');
-        const navLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
-
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            navLink?.classList.add('active');
-        } else {
-            navLink?.classList.remove('active');
-        }
-    });
-}
-
-window.addEventListener('scroll', scrollActive);
-
-/* ==================== Header Shadow on Scroll ==================== */
-const header = document.getElementById('header');
-
-function scrollHeader() {
-    if (window.scrollY >= 50) {
-        header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
-    } else {
-        header.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
-    }
-}
-
-window.addEventListener('scroll', scrollHeader);
-
-/* ==================== Scroll Reveal Animation ==================== */
-function reveal() {
-    const reveals = document.querySelectorAll('.timeline-item, .project-card, .contact-card, .skills-box');
-
-    reveals.forEach(element => {
-        const windowHeight = window.innerHeight;
-        const elementTop = element.getBoundingClientRect().top;
-        const elementVisible = 150;
-
-        if (elementTop < windowHeight - elementVisible) {
-            element.classList.add('revealed');
-        }
-    });
-}
-
-window.addEventListener('scroll', reveal);
-
-// Initial reveal check
-document.addEventListener('DOMContentLoaded', () => {
-    reveal();
-
-    // Set current year in footer
-    const yearElement = document.getElementById('current-year');
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
-});
-
-/* ==================== Smooth Scroll for Safari ==================== */
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
-});
+init();

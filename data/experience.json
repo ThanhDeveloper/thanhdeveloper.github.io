@@ -1,0 +1,176 @@
+{
+  "experience": [
+    {
+      "id": "fpt-software",
+      "type": "employment",
+      "company": "FPT Software",
+      "position": "Senior Software Engineer / Team Lead",
+      "start": "2026-03",
+      "end": null,
+      "location": "Da Nang, Vietnam",
+      "logo": "assets/images/logos/fptsoftware.webp",
+      "summary": "One of Vietnam's largest IT service providers. I lead development on Accord, a RegTech platform for SM&CR compliance, in a team of 30+.",
+      "clients": [
+        "United Kingdom"
+      ],
+      "highlights": [
+        "Lead a cross-functional development team, run code reviews, and uphold coding standards and best practices.",
+        "Design and build scalable ASP.NET Core services following Clean Architecture and Domain-Driven Design.",
+        "Implemented GDPR features: data retention, right to erasure, consent management, and audit trails.",
+        "Work directly with clients and product owners to gather requirements, estimate effort, and define solutions.",
+        "Mentor junior and mid-level developers through pair programming and knowledge sharing.",
+        "Investigate and resolve production issues to keep the system stable and compliant.",
+        "Use GitHub Copilot to speed up development, code reviews, and unit test generation."
+      ]
+    },
+    {
+      "id": "axon-active",
+      "type": "employment",
+      "company": "Axon Active",
+      "position": "Senior Software Engineer",
+      "start": "2023-07",
+      "end": "2026-02",
+      "location": "Da Nang, Vietnam",
+      "logo": "assets/images/logos/axonactive.webp",
+      "summary": "Swiss offshore software company. I built Sofia, an enterprise healthcare platform, in a team of 50+ across Vietnam, the Philippines, Switzerland, and Germany.",
+      "clients": [
+        "Switzerland",
+        "Germany",
+        "Italy"
+      ],
+      "highlights": [
+        "Developed and maintained ASP.NET Core (.NET 8/9) microservices following Clean Architecture and Domain-Driven Design.",
+        "Designed GraphQL APIs with Hot Chocolate for flexible data access across multiple healthcare domains.",
+        "Integrated Azure services: Entra ID (OAuth2/OIDC), Service Bus, Event Grid, AKS, and Key Vault.",
+        "Worked with React and Relay frontend teams to define API contracts, resolve integration blockers, and meet sprint deadlines.",
+        "Automated releases with CI/CD and GitOps using Argo CD and Azure DevOps.",
+        "Owned backlog tasks end to end within sprint timelines and flagged risks early.",
+        "Communicated directly with Swiss and European clients to clarify requirements and report progress.",
+        "Used Claude Code for implementation, debugging, refactoring, and documentation, accelerating delivery and improving code consistency.",
+        "Mentored team members through code reviews and knowledge sharing on GraphQL and microservice patterns."
+      ]
+    },
+    {
+      "id": "cmc-global",
+      "type": "employment",
+      "company": "CMC Global",
+      "position": "Software Engineer",
+      "start": "2022-09",
+      "end": "2023-06",
+      "location": "Da Nang, Vietnam",
+      "logo": "assets/images/logos/cmcglobal.webp",
+      "summary": "Backend developer on a financial management system and a government maritime portal for Singapore.",
+      "clients": [
+        "Singapore"
+      ],
+      "highlights": [
+        "Built ASP.NET Core Web APIs and microservice modules.",
+        "Built background workers for asynchronous processing and notifications.",
+        "Improved response times with Redis caching.",
+        "Built dynamic queries with SqlKata across SQL Server and MongoDB data.",
+        "Deployed with Docker on Windows Server and IIS, with secure access over OpenVPN.",
+        "Added monitoring and logging, and optimized content delivery with a CDN."
+      ]
+    },
+    {
+      "id": "glotech",
+      "type": "employment",
+      "company": "Glotech JSC",
+      "position": "Fullstack Software Engineer / Team Lead",
+      "start": "2020-07",
+      "end": "2022-08",
+      "location": "Da Nang, Vietnam",
+      "logo": "assets/images/logos/glotech.webp",
+      "summary": "Delivered healthcare, insurance, and e-commerce products in teams of 8, leading the team on the Biduty auction platform.",
+      "clients": [
+        "Japan",
+        "Vietnam"
+      ],
+      "highlights": [
+        "Developed backends with ASP.NET Web API and ASP.NET Core, with Angular 12 frontends.",
+        "Built data visualizations for health metrics and simulation results.",
+        "Built CSV and Excel import/export for large datasets and optimized data processing.",
+        "Integrated MoMo payments, Goship shipping, and OAuth2 social login.",
+        "Deployed with Docker on AWS EC2 and RDS behind Nginx."
+      ]
+    },
+    {
+      "id": "bys",
+      "type": "employment",
+      "company": "BYS JSC",
+      "position": "Software Engineer",
+      "start": "2018-07",
+      "end": "2020-05",
+      "location": "Da Nang, Vietnam",
+      "logo": "assets/images/logos/bys.webp",
+      "summary": "Developed and maintained ERP and e-commerce systems for Vietnamese manufacturing and retail businesses, in a team of 50+.",
+      "clients": [
+        "Vietnam"
+      ],
+      "highlights": [
+        "Designed and built ERP core modules and business workflows.",
+        "Developed user interfaces and business features for e-commerce platforms.",
+        "Implemented reporting and statistics modules to support business decisions.",
+        "Customized and maintained systems to meet client requirements and keep them stable."
+      ]
+    },
+    {
+      "id": "one-global",
+      "type": "freelance",
+      "company": "One Global Innovation",
+      "position": "Fullstack Software Engineer (backend-focused)",
+      "start": "2022-12",
+      "end": "2024-03",
+      "location": "Remote · Kuwait",
+      "logo": "assets/images/logos/oneglobal.webp",
+      "summary": "The digital transformation arm of One Global Holding.",
+      "clients": [
+        "Kuwait"
+      ],
+      "highlights": [
+        "Developed ASP.NET Core Web API microservices for flight and hotel booking.",
+        "Integrated Sabre and TBO Holidays for real-time booking and pricing.",
+        "Built messaging and notifications with Firebase and Twilio, and routed services through an Ocelot API gateway.",
+        "Gathered requirements and delivered technical solutions directly with the client."
+      ]
+    },
+    {
+      "id": "ktv-drone",
+      "type": "freelance",
+      "company": "KTV Working Drone",
+      "position": "Fullstack Software Engineer",
+      "start": null,
+      "end": null,
+      "location": "Remote · Norway",
+      "logo": null,
+      "summary": "Maintenance and enhancement of drone operation and HRM applications.",
+      "clients": [
+        "Norway"
+      ],
+      "highlights": [
+        "Resolved production issues and customer-reported defects across multiple systems.",
+        "Delivered change requests and features, including HR scheduling, attendance, and reporting.",
+        "Performed root cause analysis and improved stability and performance through refactoring."
+      ]
+    },
+    {
+      "id": "debera",
+      "type": "freelance",
+      "company": "Debera",
+      "position": "Backend Software Engineer",
+      "start": null,
+      "end": null,
+      "location": "Remote · Japan",
+      "logo": null,
+      "summary": "Maintenance and upgrades for ride-hailing applications.",
+      "clients": [
+        "Japan"
+      ],
+      "highlights": [
+        "Recovered a build with missing source code and brought it up to the latest version.",
+        "Delivered change requests and feature enhancements from stakeholders.",
+        "Performed root cause analysis and fixed recurring issues."
+      ]
+    }
+  ]
+}

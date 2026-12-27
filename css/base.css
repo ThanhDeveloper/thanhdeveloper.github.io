@@ -1,0 +1,133 @@
+/* Design tokens, reset, typography, and page layout. */
+@font-face {
+  font-family: "Geist";
+  src: url("../assets/fonts/geist-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  --bg: #fcfcfd;
+  --surface: #ffffff;
+  --surface-2: #f3f3f6;
+  --text: #16161a;
+  --text-muted: #3a3a44;
+  --text-subtle: #55555f;
+  --border: #e5e5ea;
+  --border-strong: #8b8b96;
+  --accent: #4b3fce;
+  --accent-hover: #3d32b0;
+  --accent-contrast: #ffffff;
+  --accent-soft: #efedfc;
+  --header-bg: rgb(252 252 253 / 0.85);
+  --shadow: 0 1px 2px rgb(16 16 24 / 0.06), 0 8px 24px -12px rgb(16 16 24 / 0.18);
+
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Code", Menlo, Consolas, monospace;
+
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
+  --text-title: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+  --text-display: clamp(2.25rem, 1.4rem + 3.6vw, 3.5rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+
+  --container: 70rem;
+  --gutter: clamp(1.25rem, 5vw, 2.5rem);
+  --header-height: 4rem;
+  --section-space: clamp(3.5rem, 8vw, 6rem);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Dark palette. theme.js keeps data-theme in step with the system or the visitor's choice. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0b0f;
+  --surface: #121218;
+  --surface-2: #1a1a22;
+  --text: #ededf1;
+  --text-muted: #cbcbd4;
+  --text-subtle: #a9a9b5;
+  --border: #25252e;
+  --border-strong: #666673;
+  --accent: #a9a1ff;
+  --accent-hover: #bdb7ff;
+  --accent-contrast: #100d33;
+  --accent-soft: #1d1a38;
+  --header-bg: rgb(11 11 15 / 0.85);
+  --shadow: 0 8px 24px -12px rgb(0 0 0 / 0.7);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  font-size: 106.25%; /* 17px at default browser settings; still respects user zoom */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-height) + var(--space-3));
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4 { line-height: 1.2; letter-spacing: -0.02em; font-weight: 600; text-wrap: balance; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 0.2em; }
+ul, ol { list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+button { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--radius-sm); }
+main:focus { outline: none; }
+::selection { background: var(--accent); color: var(--accent-contrast); }
+
+.container { width: min(100%, var(--container)); margin-inline: auto; padding-inline: var(--gutter); }
+/* Reserve the viewport while content loads so the footer does not jump. */
+#main { min-height: 100vh; }
+.fallback { padding-block: var(--space-7); }
+
+.section { border-top: 1px solid var(--border); }
+.section > .container { padding-block: var(--section-space); }
+.section__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+.section__title { font-size: var(--text-title); letter-spacing: -0.03em; }
+.section__intro { color: var(--text-subtle); font-size: var(--text-md); line-height: 1.55; margin-top: var(--space-2); max-width: 36ch; }
+
+@media (min-width: 60rem) {
+  .section__grid { grid-template-columns: 14rem minmax(0, 1fr); gap: var(--space-7); }
+  .section__header { position: sticky; top: calc(var(--header-height) + var(--space-6)); align-self: start; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .reveal { opacity: 0; transform: translateY(12px); transition: opacity 0.5s var(--ease), transform 0.5s var(--ease); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+}
+
+@media print {
+  .header, .footer, .hero__actions, .filters { display: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+}

@@ -1,0 +1,77 @@
+{
+  "archiveUrl": "https://github.com/ThanhDeveloper/thanhdeveloper.github.io/tree/master/certificates",
+  "certifications": [
+    {
+      "id": "ms-azure-developer-associate", "type": "certification",
+      "name": "Microsoft Certified: Azure Developer Associate (AZ-204)", "issuer": "Microsoft", "category": "Cloud",
+      "issueDate": "2026-05-29", "expirationDate": "2027-05-30",
+      "credentialId": "CC966D3AF1EA9754",
+      "credentialUrl": null,
+      "file": "certificates/Azure_Developer_Associate_Az204.pdf",
+      "icon": "b-microsoftazure", "image": null, "featured": true
+    },
+    {
+      "id": "github-copilot", "type": "certification",
+      "name": "GitHub Copilot (GH-300)", "issuer": "Microsoft", "category": "AI & developer tools",
+      "issueDate": "2026-09-07", "expirationDate": "2028-09-08",
+      "credentialId": "37314D59B229F3EC",
+      "credentialUrl": null,
+      "file": "certificates/GitHub_Copilot_GH300.pdf",
+      "icon": "b-github", "image": null, "featured": true
+    },
+    {
+      "id": "ms-azure-fundamentals", "type": "certification",
+      "name": "Microsoft Certified: Azure Fundamentals (AZ-900)", "issuer": "Microsoft", "category": "Cloud",
+      "issueDate": "2023-06-16", "expirationDate": null,
+      "credentialId": "I796-8581",
+      "credentialUrl": null,
+      "file": "certificates/Azure_AzureFundamentalCertificate.pdf",
+      "icon": "b-microsoftazure", "image": null, "featured": false
+    },
+    {
+      "id": "scrum-master", "type": "certification",
+      "name": "Scrum Master Accredited Certification", "issuer": "International Scrum Institute", "category": "Agile & project management",
+      "issueDate": "2023-01-07", "expirationDate": null,
+      "credentialId": "62116492732893",
+      "credentialUrl": "https://www.scrum-institute.org/badges/62116492732893",
+      "file": "certificates/Scrum_ScrumInstituteCertificate.pdf",
+      "icon": "i-badge-check", "image": null, "featured": false
+    },
+    {
+      "id": "anthropic-claude-code", "type": "course",
+      "name": "Claude Code in Action", "issuer": "Anthropic", "category": "AI & developer tools",
+      "issueDate": "2026-03-07", "expirationDate": null,
+      "credentialId": "ac4tvewbfrrf",
+      "credentialUrl": "https://verify.skilljar.com/c/ac4tvewbfrrf",
+      "file": "certificates/Anthropic_CloudCodeInAction.pdf",
+      "icon": "b-anthropic", "image": null, "featured": false
+    },
+    {
+      "id": "anthropic-agent-skills", "type": "course",
+      "name": "Introduction to Agent Skills", "issuer": "Anthropic", "category": "AI & developer tools",
+      "issueDate": null, "expirationDate": null,
+      "credentialId": "48z84uqz75oe",
+      "credentialUrl": "https://verify.skilljar.com/c/48z84uqz75oe",
+      "file": "certificates/Anthropic_IntroductionToAgentSkill.pdf",
+      "icon": "b-anthropic", "image": null, "featured": false
+    },
+    {
+      "id": "google-project-management-foundations", "type": "course",
+      "name": "Foundations of Project Management", "issuer": "Google · Coursera", "category": "Agile & project management",
+      "issueDate": "2024-03-21", "expirationDate": null,
+      "credentialId": "WLBGL85Y9YNJ",
+      "credentialUrl": "https://coursera.org/verify/WLBGL85Y9YNJ",
+      "file": "certificates/Google_ProjectManagement.pdf",
+      "icon": "b-google", "image": null, "featured": false
+    },
+    {
+      "id": "udemy-aws-saa", "type": "course",
+      "name": "Ultimate AWS Certified Solutions Architect Associate (SAA-C03)", "issuer": "Udemy", "category": "Cloud",
+      "issueDate": "2023-05-26", "expirationDate": null,
+      "credentialId": "UC-88823e09-2a42-41e6-9bb5-d9e314162147",
+      "credentialUrl": "https://ude.my/UC-88823e09-2a42-41e6-9bb5-d9e314162147",
+      "file": "certificates/Aws_AwsSolutionArtchitectUdemyCert.pdf",
+      "icon": "b-udemy", "image": null, "featured": false
+    }
+  ]
+}

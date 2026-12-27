@@ -1,0 +1,321 @@
+{
+  "categories": [
+    {
+      "id": "development",
+      "name": "Development",
+      "highlights": [
+        "Designing and building highly scalable microservices architectures",
+        "Developing applications for high concurrency and heavy traffic",
+        "Implementing event-driven architecture with message buses (RabbitMQ, Azure Service Bus)",
+        "Building application backends in ASP.NET Core and Node.js",
+        "Building RESTful APIs and GraphQL services"
+      ],
+      "groups": [
+        {
+          "name": "Languages",
+          "skills": [
+            {
+              "name": "C#",
+              "icon": null
+            },
+            {
+              "name": "TypeScript",
+              "icon": null
+            },
+            {
+              "name": "JavaScript",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "Backend & APIs",
+          "skills": [
+            {
+              "name": "ASP.NET Core",
+              "icon": "b-dotnet"
+            },
+            {
+              "name": "ASP.NET MVC / Web API",
+              "icon": null
+            },
+            {
+              "name": "Node.js",
+              "icon": "b-nodedotjs"
+            },
+            {
+              "name": "NestJS",
+              "icon": "b-nestjs"
+            },
+            {
+              "name": "GraphQL",
+              "icon": "b-graphql"
+            },
+            {
+              "name": "REST APIs",
+              "icon": null
+            },
+            {
+              "name": "Hot Chocolate",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "Frontend",
+          "skills": [
+            {
+              "name": "React",
+              "icon": "b-react"
+            },
+            {
+              "name": "Angular",
+              "icon": "b-angular"
+            }
+          ]
+        },
+        {
+          "name": "Databases",
+          "skills": [
+            {
+              "name": "SQL Server",
+              "icon": "b-microsoftsqlserver"
+            },
+            {
+              "name": "PostgreSQL",
+              "icon": "b-postgresql"
+            },
+            {
+              "name": "MongoDB",
+              "icon": "b-mongodb"
+            }
+          ]
+        },
+        {
+          "name": "Architecture",
+          "skills": [
+            {
+              "name": "Microservices",
+              "icon": null
+            },
+            {
+              "name": "Event-driven",
+              "icon": null
+            },
+            {
+              "name": "Clean Architecture",
+              "icon": null
+            },
+            {
+              "name": "Domain-Driven Design",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "Messaging",
+          "skills": [
+            {
+              "name": "RabbitMQ",
+              "icon": "b-rabbitmq"
+            },
+            {
+              "name": "Azure Service Bus",
+              "icon": "b-microsoftazure"
+            },
+            {
+              "name": "Background Workers",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "Testing & quality",
+          "skills": [
+            {
+              "name": "xUnit",
+              "icon": null
+            },
+            {
+              "name": "MSTest",
+              "icon": null
+            },
+            {
+              "name": "SonarCloud",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "AI-assisted development",
+          "skills": [
+            {
+              "name": "GitHub Copilot",
+              "icon": "b-github"
+            },
+            {
+              "name": "Claude Code",
+              "icon": "b-anthropic"
+            },
+            {
+              "name": "Codex",
+              "icon": null
+            },
+            {
+              "name": "Cursor",
+              "icon": null
+            },
+            {
+              "name": "Semantic Kernel",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "Tools",
+          "skills": [
+            {
+              "name": "Visual Studio",
+              "icon": null
+            },
+            {
+              "name": "JetBrains Rider",
+              "icon": null
+            },
+            {
+              "name": "VS Code",
+              "icon": null
+            },
+            {
+              "name": "Git",
+              "icon": null
+            },
+            {
+              "name": "GitHub",
+              "icon": "b-github"
+            },
+            {
+              "name": "GitLab",
+              "icon": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud-devops",
+      "name": "Cloud & DevOps",
+      "highlights": [
+        "Working across multiple cloud platforms",
+        "Hosting and managing websites",
+        "Continuous integration, delivery, and deployment"
+      ],
+      "groups": [
+        {
+          "name": "Cloud & services",
+          "skills": [
+            {
+              "name": "AWS",
+              "icon": "b-amazonaws"
+            },
+            {
+              "name": "Azure",
+              "icon": "b-microsoftazure"
+            },
+            {
+              "name": "DigitalOcean",
+              "icon": "b-digitalocean"
+            },
+            {
+              "name": "Firebase",
+              "icon": "b-firebase"
+            },
+            {
+              "name": "Twilio",
+              "icon": "b-twilio"
+            },
+            {
+              "name": "GoDaddy",
+              "icon": "b-godaddy"
+            }
+          ]
+        },
+        {
+          "name": "Containers & orchestration",
+          "skills": [
+            {
+              "name": "Docker",
+              "icon": "b-docker"
+            },
+            {
+              "name": "Kubernetes",
+              "icon": "b-kubernetes"
+            },
+            {
+              "name": "K3s",
+              "icon": "b-k3s"
+            },
+            {
+              "name": "Rancher",
+              "icon": "b-rancher"
+            },
+            {
+              "name": "Portainer",
+              "icon": "b-portainer"
+            }
+          ]
+        },
+        {
+          "name": "CI/CD & GitOps",
+          "skills": [
+            {
+              "name": "GitHub Actions",
+              "icon": "b-githubactions"
+            },
+            {
+              "name": "Jenkins",
+              "icon": "b-jenkins"
+            },
+            {
+              "name": "Argo CD",
+              "icon": "b-argo"
+            },
+            {
+              "name": "Azure DevOps",
+              "icon": null
+            },
+            {
+              "name": "Terraform",
+              "icon": null
+            }
+          ]
+        },
+        {
+          "name": "Infrastructure & observability",
+          "skills": [
+            {
+              "name": "Linux",
+              "icon": "b-linux"
+            },
+            {
+              "name": "Nginx",
+              "icon": "b-nginx"
+            },
+            {
+              "name": "Redis",
+              "icon": "b-redis"
+            },
+            {
+              "name": "Prometheus",
+              "icon": "b-prometheus"
+            },
+            {
+              "name": "Grafana",
+              "icon": "b-grafana"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
