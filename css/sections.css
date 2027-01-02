@@ -123,3 +123,7 @@
 .contact__link:hover .contact__handle { color: var(--accent); }
 .contact__label { display: block; font-size: var(--text-xs); color: var(--text-subtle); }
 .contact__handle { display: block; font-weight: 500; overflow-wrap: anywhere; }
+
+/* ---------- Beyond engineering ---------- */
+.beyond__summary { color: var(--text-muted); max-width: 66ch; }
+.beyond__channels { display: flex; flex-wrap: wrap; column-gap: var(--space-5); margin-top: var(--space-3); }

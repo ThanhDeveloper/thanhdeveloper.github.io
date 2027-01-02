@@ -86,6 +86,14 @@
       "summary": "ERP and internal management systems for manufacturing and business operations."
     }
   ],
+  "beyond": {
+    "title": "Beyond engineering",
+    "summary": "Outside of work, I'm also a content creator on social media 😄",
+    "links": [
+      { "id": "youtube", "label": "YouTube: SumoBuddies", "url": "https://www.youtube.com/@SumoBuddies" },
+      { "id": "tiktok", "label": "TikTok: SumoFamily", "url": "https://www.tiktok.com/@sumofamilyshop" }
+    ]
+  },
   "languages": [
     {
       "name": "English",

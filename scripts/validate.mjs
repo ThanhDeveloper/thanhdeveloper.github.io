@@ -44,6 +44,9 @@ if (errors.length === 0) {
     checkIcon(item.icon, `social[${item.id}]`);
     checkUrl(item.url, `social[${item.id}]`);
   }
+  for (const item of profile.beyond ? checkList(profile.beyond.links, 'beyond', ['label', 'url']) : []) {
+    checkUrl(item.url, `beyond[${item.id}]`);
+  }
   if (profile.resume?.enabled) {
     for (const entry of [profile.resume, profile.resume.pdf]) {
       if (entry?.file && !existsSync(join(root, entry.file))) warnings.push(`resume: ${entry.file} not found, so its button stays hidden`);

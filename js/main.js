@@ -10,12 +10,13 @@ import { certifications } from './sections/certifications.js';
 import { achievements } from './sections/achievements.js';
 import { education } from './sections/education.js';
 import { contact } from './sections/contact.js';
+import { beyond } from './sections/beyond.js';
 import { initTheme } from './ui/theme.js';
 import { initNavigation } from './ui/navigation.js';
 import { initReveal, initCopyButtons } from './ui/interactions.js';
 
 /** Page order. */
-const SECTIONS = [hero, about, experience, projects, skills, certifications, achievements, education, contact];
+const SECTIONS = [hero, about, experience, projects, skills, certifications, achievements, education, contact, beyond];
 
 async function init() {
   const main = document.getElementById('main');

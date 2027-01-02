@@ -27,7 +27,7 @@ export function initNavigation(items) {
   window.matchMedia('(min-width: 64rem)').addEventListener('change', () => setOpen(false));
 
   // Highlight the section under the header.
-  const sections = [...document.querySelectorAll('main > section[id]')];
+  const sections = available.map((item) => document.getElementById(item.id));
   let queued = false;
   const update = () => {
     queued = false;
